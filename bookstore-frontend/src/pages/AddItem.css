@@ -1,0 +1,46 @@
+.add-item-container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.add-item-container h2 {
+  color: #333;
+}
+
+.add-item-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-item-container label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.add-item-container input,
+.add-item-container textarea,
+.add-item-container select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.add-item-container button {
+  background: #28a745;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.add-item-container button:hover {
+  background: #218838;
+}
